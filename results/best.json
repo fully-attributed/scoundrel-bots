@@ -1,0 +1,40 @@
+{
+ "player": "best",
+ "seed": 1,
+ "games": 2000,
+ "winRate": 0.8275,
+ "winRate95": [
+  0.8109,
+  0.8441
+ ],
+ "meanScore": -4.69,
+ "meanScore95": [
+  -6.72,
+  -2.67
+ ],
+ "averageWhenWon": 11.0,
+ "averageWhenLost": -80.0,
+ "sameDecksOldBot": {
+  "winRate": 0.6945,
+  "meanScore": -21.68
+ },
+ "steps1000GamesSeed7": {
+  "old bot": 0.647,
+  "solve the real ending only": 0.704,
+  "and inside imagined games": 0.782
+ },
+ "quickPlayerAlone": {
+  "before": 0.26,
+  "evolved with the solver behind it": 0.57
+ },
+ "reshuffleTest1000Games": {
+  "normal": 0.794,
+  "hidden cards reshuffled after every room": 0.802
+ },
+ "solverCheckedAgainstPython": {
+  "endings": 800,
+  "same": 799,
+  "missedABetterResult": 1,
+  "claimedTooMuch": 0
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "thrown": [
+  {
+   "strategy": "random",
+   "games": 4000,
+   "wins": 0,
+   "unsure": 0,
+   "deckImpossible": 46,
+   "roomsPlayedAfterItWasLost": 0.3,
+   "thrownInRoom_1to15": [
+    1115,
+    1547,
+    911,
+    289,
+    79,
+    11,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "strategy": "greedy",
+   "games": 4000,
+   "wins": 0,
+   "unsure": 0,
+   "deckImpossible": 46,
+   "roomsPlayedAfterItWasLost": 6.28,
+   "thrownInRoom_1to15": [
+    115,
+    230,
+    464,
+    730,
+    764,
+    676,
+    467,
+    274,
+    133,
+    66,
+    27,
+    7,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "strategy": "greedy-left",
+   "games": 4000,
+   "wins": 32,
+   "unsure": 0,
+   "deckImpossible": 46,
+   "roomsPlayedAfterItWasLost": 5.73,
+   "thrownInRoom_1to15": [
+    145,
+    161,
+    286,
+    456,
+    505,
+    592,
+    484,
+    447,
+    327,
+    220,
+    159,
+    84,
+    44,
+    12,
+    0
+   ]
+  },
+  {
+   "strategy": "tournament",
+   "games": 500,
+   "wins": 333,
+   "unsure": 0,
+   "deckImpossible": 4,
+   "roomsPlayedAfterItWasLost": 3.3,
+   "thrownInRoom_1to15": [
+    15,
+    10,
+    10,
+    16,
+    15,
+    14,
+    21,
+    22,
+    20,
+    9,
+    7,
+    3,
+    1,
+    0,
+    0
+   ]
+  }
+ ],
+ "impossibleDecks": {
+  "decks": 3000,
+  "roomsAnyoneCanSurvive": {
+   "0": 606,
+   "1": 1228,
+   "2": 541,
+   "3": 167,
+   "4": 32,
+   "5": 10,
+   "6": 1,
+   "7": 1,
+   "12": 2,
+   "13": 26,
+   "14": 386
+  }
+ },
+ "deadlyFirstRooms": [
+  7902,
+  135751
+ ],
+ "twoDeadlyRoomsInARow": 0.002189
+}

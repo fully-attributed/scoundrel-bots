@@ -1,0 +1,6 @@
+average over random decks, 50000000 dives per room, tilt 0.15
+  ways to play one deck: 2.177e+19 +- 1.7e+17
+  of which winning: 5.059e+15 +- 4.1e+14
+average over random decks, 50000000 dives per room, tilt 0.2
+  ways to play one deck: 2.15e+19 +- 2.5e+17
+  of which winning: 5.915e+15 +- 5e+14

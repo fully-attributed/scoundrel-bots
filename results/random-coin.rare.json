@@ -1,0 +1,5 @@
+{
+  "strategy": "random-coin", "weaponRule": "lower", "method": "multilevel splitting", "gamesPerStage": 500000, "repeats": 60,
+  "clearsRoom_1to15": [0.7713, 0.4142, 0.1966, 0.08455, 0.03267, 0.01106, 0.003194, 0.0007588, 0.0001349, 1.594e-05, 1.03e-06, 2.65e-08, 1.671e-10, 1.481e-13, 3.488e-16],
+  "winRate": 3.488e-16, "standardError": 3.1e-17, "oneIn": 2.867e+15
+}

@@ -1,0 +1,35 @@
+{
+ "games": 4000,
+ "futures": 100,
+ "depth": "end",
+ "rows": [
+  {
+   "dreamPlayer": "greedy-left",
+   "goal": "health minus monsters left",
+   "winRate": 0.298,
+   "meanScore": -16.5,
+   "secondsFor1000Games": 7.0
+  },
+  {
+   "dreamPlayer": "greedy-left",
+   "goal": "win",
+   "winRate": 0.129,
+   "meanScore": -111.1,
+   "secondsFor1000Games": 4.7
+  },
+  {
+   "dreamPlayer": "evolved",
+   "goal": "health minus monsters left",
+   "winRate": 0.409,
+   "meanScore": -12.7,
+   "secondsFor1000Games": 18.2
+  },
+  {
+   "dreamPlayer": "evolved",
+   "goal": "win",
+   "winRate": 0.553,
+   "meanScore": -42.6,
+   "secondsFor1000Games": 16.4
+  }
+ ]
+}

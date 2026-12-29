@@ -1,0 +1,13 @@
+ 64.6%  10D 6S 5S                          health  9, weapon 10 last 99, leaves 9S
+ 66.2%  10D 9S(weapon) 6S(weapon)          health 20, weapon 10 last 6, leaves 5S   <- OBVIOUS
+ 59.8%  10D 9S(weapon) 5S                  health 15, weapon 10 last 9, leaves 6S
+ 54.8%  10D 9S 5S                          health  6, weapon 10 last 99, leaves 6S
+ 51.8%  10D 9S(weapon) 6S                  health 14, weapon 10 last 9, leaves 5S
+ 47.4%  10D 9S 6S                          health  5, weapon 10 last 99, leaves 5S
+ 62.0%  10D 9S(weapon) 5S(weapon)          health 20, weapon 10 last 5, leaves 6S
+ 74.2%  SKIP                               health 20, weapon 0 last 99, leaves -
+ 46.8%  10D 6S(weapon) 5S(weapon)          health 20, weapon 10 last 5, leaves 9S
+ 30.8%  10D 9S 6S(weapon)                  health 11, weapon 10 last 6, leaves 5S
+ 29.4%  10D 6S(weapon) 5S                  health 15, weapon 10 last 6, leaves 9S
+ 25.0%  10D 6S 5S(weapon)                  health 14, weapon 10 last 5, leaves 9S
+ 21.8%  10D 9S 5S(weapon)                  health 11, weapon 10 last 5, leaves 6S

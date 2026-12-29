@@ -1,0 +1,7 @@
+shuffles of the 44 cards: 44! = 2.6583e+54
+  treating same-rank clubs and spades as one: 44!/2^13 = 3.2450e+50
+opening rooms: C(44,4) = 135,751
+  no monsters 2.25%, all monsters 11.01%, no weapon 38.57%
+damage in the deck 208, health 20 + potions 54 = 74, so weapons must absorb at least 135
+positions, never skipping: 2.112e+15
+positions, with skips:     2.000e+38  (before the skipped cards come round again)

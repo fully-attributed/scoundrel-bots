@@ -1,0 +1,16 @@
+no weapon yet: 135751 rooms, options per room (skip included): min 25, mean 34.19, max 47 (e.g. 2C 3C 2D 3D)
+  different results per room: mean 12.71
+  0 monsters:   2.3% of rooms, mean 25.0 options, 7.4 different results
+  1 monsters:  15.6% of rooms, mean 32.6 options, 14.5 different results
+  2 monsters:  36.6% of rooms, mean 37.0 options, 15.5 different results
+  3 monsters:  34.5% of rooms, mean 35.4 options, 11.8 different results
+  4 monsters:  11.0% of rooms, mean 25.0 options, 5.0 different results
+  histogram {options: rooms}: 25:55294 31:8424 35:8424 37:3237 38:25272 45:3276 46:20592 47:11232
+carrying a fresh weapon: 123410 rooms, options per room (skip included): min 25, mean 82.59, max 137 (e.g. 2C 3C 4C 5C)
+  different results per room: mean 28.92
+  0 monsters:   1.9% of rooms, mean 25.0 options, 7.1 different results
+  1 monsters:  14.3% of rooms, mean 43.0 options, 18.4 different results
+  2 monsters:  35.8% of rooms, mean 67.7 options, 29.2 different results
+  3 monsters:  35.8% of rooms, mean 98.6 options, 34.2 different results
+  4 monsters:  12.1% of rooms, mean 135.1 options, 28.3 different results
+  histogram {options: rooms}: 25:2380 43:17680 61:468 63:936 65:364 67:11232 68:22464 69:8736 91:2808 95:2496 98:20592 101:18304 121:78 129:3432 137:11440

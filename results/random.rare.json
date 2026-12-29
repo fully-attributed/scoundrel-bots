@@ -1,0 +1,5 @@
+{
+  "strategy": "random", "weaponRule": "lower", "method": "multilevel splitting", "gamesPerStage": 500000, "repeats": 100,
+  "clearsRoom_1to15": [0.7682, 0.3924, 0.1784, 0.07423, 0.02812, 0.009394, 0.002706, 0.0006399, 0.0001157, 1.457e-05, 1.101e-06, 3.835e-08, 3.822e-10, 5.669e-13, 1.824e-15],
+  "winRate": 1.824e-15, "standardError": 1.4e-16, "oneIn": 5.484e+14
+}

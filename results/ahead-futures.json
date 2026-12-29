@@ -1,0 +1,150 @@
+{
+ "machine": "Apple M5, all 10 cores",
+ "goal": "health minus monsters left",
+ "rows": [
+  {
+   "roomsAhead": 1,
+   "futures": 100,
+   "games": 1000,
+   "wins": 98,
+   "winRate": 0.098,
+   "winRate95": [
+    0.0810817276486,
+    0.117995098815
+   ],
+   "secondsFor1000Games": 1.4
+  },
+  {
+   "roomsAhead": 2,
+   "futures": 100,
+   "games": 1000,
+   "wins": 179,
+   "winRate": 0.179,
+   "winRate95": [
+    0.156481724347,
+    0.203975144546
+   ],
+   "secondsFor1000Games": 2.2
+  },
+  {
+   "roomsAhead": 3,
+   "futures": 100,
+   "games": 1000,
+   "wins": 215,
+   "winRate": 0.215,
+   "winRate95": [
+    0.19065300973,
+    0.241528322464
+   ],
+   "secondsFor1000Games": 2.9
+  },
+  {
+   "roomsAhead": "end",
+   "futures": 100,
+   "games": 1000,
+   "wins": 317,
+   "winRate": 0.317,
+   "winRate95": [
+    0.288906988293,
+    0.346493656589
+   ],
+   "secondsFor1000Games": 7.2
+  },
+  {
+   "roomsAhead": 1,
+   "futures": 500,
+   "games": 1000,
+   "wins": 99,
+   "winRate": 0.099,
+   "winRate95": [
+    0.0819951558613,
+    0.119074016805
+   ],
+   "secondsFor1000Games": 5.6
+  },
+  {
+   "roomsAhead": 2,
+   "futures": 500,
+   "games": 1000,
+   "wins": 191,
+   "winRate": 0.191,
+   "winRate95": [
+    0.167836528904,
+    0.216528494422
+   ],
+   "secondsFor1000Games": 10.4
+  },
+  {
+   "roomsAhead": 3,
+   "futures": 500,
+   "games": 1000,
+   "wins": 217,
+   "winRate": 0.217,
+   "winRate95": [
+    0.192560373695,
+    0.243605650905
+   ],
+   "secondsFor1000Games": 14.4
+  },
+  {
+   "roomsAhead": "end",
+   "futures": 500,
+   "games": 1000,
+   "wins": 351,
+   "winRate": 0.351,
+   "winRate95": [
+    0.322039058096,
+    0.381101357683
+   ],
+   "secondsFor1000Games": 38.8
+  },
+  {
+   "roomsAhead": 1,
+   "futures": 1000,
+   "games": 1000,
+   "wins": 103,
+   "winRate": 0.103,
+   "winRate95": [
+    0.0856545180676,
+    0.12338403941
+   ],
+   "secondsFor1000Games": 12.9
+  },
+  {
+   "roomsAhead": 2,
+   "futures": 1000,
+   "games": 1000,
+   "wins": 194,
+   "winRate": 0.194,
+   "winRate95": [
+    0.170681023126,
+    0.219661038809
+   ],
+   "secondsFor1000Games": 22.0
+  },
+  {
+   "roomsAhead": 3,
+   "futures": 1000,
+   "games": 1000,
+   "wins": 216,
+   "winRate": 0.216,
+   "winRate95": [
+    0.191606581475,
+    0.242567096922
+   ],
+   "secondsFor1000Games": 31.5
+  },
+  {
+   "roomsAhead": "end",
+   "futures": 1000,
+   "games": 1000,
+   "wins": 371,
+   "winRate": 0.371,
+   "winRate95": [
+    0.341605797173,
+    0.401381542662
+   ],
+   "secondsFor1000Games": 82.2
+  }
+ ]
+}

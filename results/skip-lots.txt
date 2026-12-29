@@ -1,0 +1,6 @@
+0          wins  78.9%  score   -6.7  skips  6.0  dies before the deck is known   9.3%  cards left when known 17.9
++3         wins  79.9%  score   -6.5  skips  6.4  dies before the deck is known   9.2%  cards left when known 19.1  vs own choice +31 -21
++10        wins  81.3%  score   -8.2  skips  7.2  dies before the deck is known   9.6%  cards left when known 21.3  vs own choice +70 -46
+first:2    wins  71.0%  score  -24.2  skips  6.6  dies before the deck is known  17.7%  cards left when known 20.9  vs own choice +104 -183
+always     wins  58.1%  score  -45.1  skips  8.6  dies before the deck is known  28.0%  cards left when known 26.0  vs own choice +87 -295
+never      wins   9.6%  score  -95.0  skips  0.0  dies before the deck is known  90.4%  cards left when known  0.0  vs own choice +6 -699
